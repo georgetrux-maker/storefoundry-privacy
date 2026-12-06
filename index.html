@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StoreFoundry Labs Offline Desktop Suite (10 Apps &amp; Games)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1218;
+      --surface: #171c25;
+      --border: #283040;
+      --text: #e6ebf2;
+      --muted: #9aa5b8;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+      --cobalt: #3b82f6;
+      --cyan: #38bdf8;
+      --gold: #facc15;
+      --link: #34d399;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --surface: #ffffff;
+        --border: #dfe5ee;
+        --text: #111827;
+        --muted: #4b5563;
+        --emerald: #059669;
+        --amber: #d97706;
+        --cobalt: #2563eb;
+        --cyan: #0284c7;
+        --gold: #ca8a04;
+        --link: #047857;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Plus Jakarta Sans", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .badge-emerald {
+      color: var(--emerald);
+      border-color: color-mix(in srgb, var(--emerald) 40%, transparent);
+      background: color-mix(in srgb, var(--emerald) 10%, transparent);
+    }
+
+    .badge-amber {
+      color: var(--amber);
+      border-color: color-mix(in srgb, var(--amber) 40%, transparent);
+      background: color-mix(in srgb, var(--amber) 10%, transparent);
+    }
+
+    .badge-cobalt {
+      color: var(--cobalt);
+      border-color: color-mix(in srgb, var(--cobalt) 40%, transparent);
+      background: color-mix(in srgb, var(--cobalt) 10%, transparent);
+    }
+
+    .badge-gold {
+      color: var(--gold);
+      border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+      background: color-mix(in srgb, var(--gold) 12%, transparent);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 6px;
+      font-size: 0.98rem;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 26px;
+      margin-bottom: 16px;
+    }
+
+    .kids-callout {
+      border-color: color-mix(in srgb, var(--gold) 45%, var(--border));
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--gold) 6%, var(--surface)),
+        var(--surface)
+      );
+    }
+
+    .app-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin: 12px 0 4px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .app-list li {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: color-mix(in srgb, var(--bg) 55%, var(--surface));
+      font-size: 0.9rem;
+    }
+
+    .app-list strong {
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: color-mix(in srgb, var(--border) 45%, transparent);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badges">
+        <span class="badge badge-emerald">StoreFoundry Labs</span>
+        <span class="badge badge-cobalt">10 Offline-First Apps &amp; Games</span>
+        <span class="badge badge-gold">COPPA / GDPR-K Kid-Safe</span>
+        <span class="badge badge-amber">Zero-Cloud Architecture</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Effective Date: December 5, 2026 &middot; Applies to all 10 <strong>StoreFoundry Labs</strong> desktop utilities &amp; games (Windows &amp; macOS)
+      </p>
+    </header>
+
+    <div class="summary-grid">
+      <div class="summary-card">
+        <h2>100% On-Device Processing</h2>
+        <p>Image conversion, video compression, Whisper subtitling, PDF scanning/OCR, photo deduplication, teleprompting, and gameplay run locally on your CPU/GPU.</p>
+      </div>
+      <div class="summary-card">
+        <h2>Zero File or Script Uploads</h2>
+        <p>Your photos, ID cards, signed PDFs, videos, teleprompter scripts, screen captures, and game saves never leave your computer.</p>
+      </div>
+      <div class="summary-card">
+        <h2>Zero Telemetry &amp; Ads</h2>
+        <p>No usage analytics, crash beacons, behavioral profiling, third-party ad SDKs, or account login requirements in any app or game.</p>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h3>1. Covered Applications &amp; Games</h3>
+        <p>
+          This Privacy Policy governs all 10 offline-first desktop applications and games published by <strong>StoreFoundry Labs</strong>:
+        </p>
+        <ul class="app-list">
+          <li><strong>DropPix AI</strong>Batch HEIC/WebP/AVIF converter, compressor, watermark &amp; local AI cutout</li>
+          <li><strong>ClipSqueeze &amp; SubAI</strong>Video/audio/GIF compressor &amp; local Whisper AI subtitle studio</li>
+          <li><strong>VaultPDF Scanner</strong>Zero-cloud PDF scanner, 2-side ID A4 composer, wet-ink signer &amp; OCR</li>
+          <li><strong>SwipeClean Studio</strong>Perceptual duplicate cleaner, swipe photo deck &amp; video diet</li>
+          <li><strong>PromptPin Studio</strong>Camera-notch floating teleprompter &amp; offline screen OCR</li>
+          <li><strong>PomoPaws Island</strong>Cozy desktop pet, Pomodoro focus timer &amp; procedural soundscape</li>
+          <li><strong>Kidoo Joy World</strong>Ad-free kid-safe ABC phonics, counting, shape rocket &amp; xylophone</li>
+          <li><strong>TidyHaven ASMR</strong>Cozy ASMR room unpacking &amp; tactile sorting puzzle game</li>
+          <li><strong>RelicDice Tactics</strong>Minimalist roguelike dice-battler &amp; relic synergy strategy game</li>
+          <li><strong>MeowSeek: 100 Cats</strong>Hand-drawn architectural hidden-object game</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>2. Data We Do Not Collect</h3>
+        <p>
+          Every StoreFoundry Labs product is built as a local-first desktop application. We do not operate cloud processing servers for user files, and we do not collect, store, sell, or transmit:
+        </p>
+        <ul>
+          <li>Photos, HEIC/RAW images, scanned documents, ID card layouts, wet-ink signatures, PDFs, videos, audio tracks, or generated SRT/VTT/ASS subtitles.</li>
+          <li>Teleprompter scripts, screen-OCR captures, perceptual photo hashes, folder paths, EXIF metadata, or batch job histories.</li>
+          <li>Personal telemetry, usage analytics, device fingerprints, IP tracking logs, advertising identifiers, or third-party crash beacons.</li>
+          <li>Game save states, high scores, Pomodoro focus streaks, or kids' learning progress — all remain strictly on your local disk.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>3. Optional First-Run AI Model Weight Downloads</h3>
+        <p>
+          All 10 applications work offline out of the box for core features, games, and utilities.
+          Only two pro media utilities offer optional on-device AI capabilities that download open-source neural weights once upon your explicit activation:
+        </p>
+        <ul>
+          <li>
+            <strong>DropPix AI (AI Background Removal):</strong> downloads ONNX segmentation weights directly from Hugging Face CDN (<code>huggingface.co</code>) upon first use.
+          </li>
+          <li>
+            <strong>ClipSqueeze &amp; SubAI (Local Whisper AI Subtitles):</strong> downloads GGML/ONNX Whisper speech-to-text weights directly from Hugging Face CDN (<code>huggingface.co</code>) upon first use.
+          </li>
+        </ul>
+        <p>
+          These downloads fetch static model files only. No user media, prompts, or identifiers are uploaded.
+          <strong>VaultPDF Scanner, SwipeClean Studio, PromptPin Studio, PomoPaws Island, Kidoo Joy World, TidyHaven ASMR, RelicDice Tactics,</strong> and <strong>MeowSeek: 100 Cats</strong> perform all processing (including local OCR, perceptual hashing, procedural WebAudio, and game logic) 100% locally with zero network model downloads required.
+        </p>
+      </section>
+
+      <section>
+        <h3>4. Local Storage, Screen Capture &amp; Sandbox Permissions</h3>
+        <p>
+          Applications request OS permissions strictly for features you explicitly invoke:
+        </p>
+        <ul>
+          <li>
+            <strong>User-Selected Files &amp; Folders:</strong> Apps access only files and directories you explicitly open, select, or drag and drop (e.g. macOS App Sandbox <code>com.apple.security.files.user-selected.read-write</code>).
+          </li>
+          <li>
+            <strong>Screen Capture for Offline OCR (PromptPin Studio only):</strong> When you trigger screen OCR, screen pixels are processed transiently in local RAM by the on-device OCR engine and are never recorded, saved silently, or transmitted over the network.
+          </li>
+          <li>
+            <strong>Local State Files:</strong> Trial counters, Pro unlock state, preferences, and local game saves are stored inside your OS application data directory on your own machine.
+          </li>
+        </ul>
+      </section>
+
+      <section class="kids-callout">
+        <h3>5. Kid-Safe Privacy Commitment (COPPA &amp; GDPR-K) — Kidoo Joy World</h3>
+        <p>
+          <strong>Kidoo Joy World</strong> is designed specifically for young children and families and strictly complies with the U.S. Children's Online Privacy Protection Act (<strong>COPPA</strong>) and EU <strong>GDPR-K</strong> standards:
+        </p>
+        <ul>
+          <li><strong>Zero Personal Data Collection:</strong> We do not ask for, collect, store, or transmit a child's name, age, email, voice, camera feed, location, or device identifier.</li>
+          <li><strong>Zero Ads &amp; Zero Tracking SDKs:</strong> No behavioral advertising, no third-party analytics SDKs, no telemetry, and no cross-app tracking.</li>
+          <li><strong>Closed Offline Environment:</strong> No external web links, no chat, no social sharing buttons, and no unmoderated user-generated content inside the child play space.</li>
+          <li><strong>Parental Gate for Purchases / Licensing:</strong> Any Pro upgrade, store checkout, or offline license entry is protected behind an adult parental gate and requires zero child data.</li>
+        </ul>
+        <p>
+          None of the other nine StoreFoundry Labs applications knowingly collect personal data from children or adults either, as no user data or telemetry leaves the user's device.
+        </p>
+      </section>
+
+      <section>
+        <h3>6. Licensing &amp; Store Purchases</h3>
+        <ul>
+          <li>
+            <strong>Microsoft Store &amp; Mac App Store:</strong> In-app purchases, 7-day free trials, and receipt verification are processed directly by Microsoft or Apple under their respective store privacy policies. We never receive your payment card details.
+          </li>
+          <li>
+            <strong>Direct Purchases (Offline Ed25519 License Keys):</strong> If you purchase a Pro Lifetime key directly via Polar.sh or Lemon Squeezy, checkout and receipt delivery are handled by the Merchant of Record. Inside each app, your Ed25519 license key
+            (<code>DPX-PRO-</code>, <code>CSQ-PRO-</code>, <code>VPDF-PRO-</code>, <code>SWCL-PRO-</code>, <code>PPIN-PRO-</code>, <code>PAWS-PRO-</code>, <code>KIDO-PRO-</code>, <code>TIDY-PRO-</code>, <code>RDIC-PRO-</code>, or <code>MEOW-PRO-</code>)
+            is verified cryptographically offline with zero license-server phone-home checks.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>7. Contact &amp; Policy Updates</h3>
+        <p>
+          If we update this Privacy Policy to reflect new offline features or store compliance requirements, the revised version and effective date will be published at this URL.
+        </p>
+        <p>
+          For privacy questions, parental inquiries, or support, contact: <strong>support@storefoundry.app</strong>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 StoreFoundry Labs &middot; 10 Local-First Desktop Apps &amp; Cozy Games &middot; Zero-Cloud Architecture
+    </footer>
+  </div>
+</body>
+</html>
