@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — StoreFoundry Labs Offline Desktop Suite (10 Apps &amp; Games)</title>
+  <title>Privacy Policy — StoreFoundry Labs Offline Suite (30 Desktop &amp; Android Apps &amp; Games)</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -50,7 +50,7 @@
     }
 
     .container {
-      max-width: 880px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 40px 20px 72px;
     }
@@ -160,11 +160,19 @@
       );
     }
 
+    .group-label {
+      margin: 18px 0 8px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--cyan);
+      letter-spacing: 0.01em;
+    }
+
     .app-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 10px;
-      margin: 12px 0 4px;
+      margin: 8px 0 4px;
       padding: 0;
       list-style: none;
     }
@@ -175,7 +183,7 @@
       border-radius: 10px;
       border: 1px solid var(--border);
       background: color-mix(in srgb, var(--bg) 55%, var(--surface));
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
     .app-list strong {
@@ -208,7 +216,7 @@
 
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.86em;
+      font-size: 0.85em;
       padding: 2px 6px;
       border-radius: 6px;
       background: color-mix(in srgb, var(--border) 45%, transparent);
@@ -236,37 +244,39 @@
     <header>
       <div class="badges">
         <span class="badge badge-emerald">StoreFoundry Labs</span>
-        <span class="badge badge-cobalt">10 Offline-First Apps &amp; Games</span>
+        <span class="badge badge-cobalt">30 Offline-First Apps &amp; Games</span>
         <span class="badge badge-gold">COPPA / GDPR-K Kid-Safe</span>
-        <span class="badge badge-amber">Zero-Cloud Architecture</span>
+        <span class="badge badge-amber">Zero-Cloud &amp; Zero-Ads</span>
       </div>
       <h1>Privacy Policy</h1>
       <p class="meta">
-        Effective Date: December 5, 2026 &middot; Applies to all 10 <strong>StoreFoundry Labs</strong> desktop utilities &amp; games (Windows &amp; macOS)
+        Effective Date: December 6, 2026 &middot; Applies to all 30 <strong>StoreFoundry Labs</strong> products (10 Windows &amp; macOS Desktop Apps/Games + 10 Android Games + 10 Android Apps on Google Play)
       </p>
     </header>
 
     <div class="summary-grid">
       <div class="summary-card">
         <h2>100% On-Device Processing</h2>
-        <p>Image conversion, video compression, Whisper subtitling, PDF scanning/OCR, photo deduplication, teleprompting, and gameplay run locally on your CPU/GPU.</p>
+        <p>Media tools, AES-256-GCM password vaults, invoices, QR scanning, SRS flashcards, WebAudio soundscapes, and all 14 games execute locally on your CPU/GPU.</p>
       </div>
       <div class="summary-card">
-        <h2>Zero File or Script Uploads</h2>
-        <p>Your photos, ID cards, signed PDFs, videos, teleprompter scripts, screen captures, and game saves never leave your computer.</p>
+        <h2>Zero Cloud Sync or Telemetry</h2>
+        <p>Your passwords, 2FA secrets, expense ledgers, invoices, health streaks, photos, PDFs, and game saves stay strictly in local device storage / AES-256-GCM encrypted vaults.</p>
       </div>
       <div class="summary-card">
-        <h2>Zero Telemetry &amp; Ads</h2>
-        <p>No usage analytics, crash beacons, behavioral profiling, third-party ad SDKs, or account login requirements in any app or game.</p>
+        <h2>Zero Ads &amp; Zero Tracking SDKs</h2>
+        <p>No advertising IDs (AAID/IDFA), no analytics SDKs, no crash beacons, no behavioral profiling, and no account registration required in any app or game.</p>
       </div>
     </div>
 
     <main>
       <section>
-        <h3>1. Covered Applications &amp; Games</h3>
+        <h3>1. Covered Applications &amp; Games (All 30 StoreFoundry Labs Products)</h3>
         <p>
-          This Privacy Policy governs all 10 offline-first desktop applications and games published by <strong>StoreFoundry Labs</strong>:
+          This Privacy Policy governs all 30 offline-first applications and games published by <strong>StoreFoundry Labs</strong> across Microsoft Store, Mac App Store, Google Play Store, and Direct Offline Licensing:
         </p>
+
+        <div class="group-label">A. Desktop Suite — Windows &amp; macOS (10 Products)</div>
         <ul class="app-list">
           <li><strong>DropPix AI</strong>Batch HEIC/WebP/AVIF converter, compressor, watermark &amp; local AI cutout</li>
           <li><strong>ClipSqueeze &amp; SubAI</strong>Video/audio/GIF compressor &amp; local Whisper AI subtitle studio</li>
@@ -279,102 +289,116 @@
           <li><strong>RelicDice Tactics</strong>Minimalist roguelike dice-battler &amp; relic synergy strategy game</li>
           <li><strong>MeowSeek: 100 Cats</strong>Hand-drawn architectural hidden-object game</li>
         </ul>
-      </section>
 
-      <section>
-        <h3>2. Data We Do Not Collect</h3>
-        <p>
-          Every StoreFoundry Labs product is built as a local-first desktop application. We do not operate cloud processing servers for user files, and we do not collect, store, sell, or transmit:
-        </p>
-        <ul>
-          <li>Photos, HEIC/RAW images, scanned documents, ID card layouts, wet-ink signatures, PDFs, videos, audio tracks, or generated SRT/VTT/ASS subtitles.</li>
-          <li>Teleprompter scripts, screen-OCR captures, perceptual photo hashes, folder paths, EXIF metadata, or batch job histories.</li>
-          <li>Personal telemetry, usage analytics, device fingerprints, IP tracking logs, advertising identifiers, or third-party crash beacons.</li>
-          <li>Game save states, high scores, Pomodoro focus streaks, or kids' learning progress — all remain strictly on your local disk.</li>
+        <div class="group-label">B. Android Games — Google Play (10 Products)</div>
+        <ul class="app-list">
+          <li><strong>BlockZen Hexa</strong><code>com.storefoundry.blockzen</code> &middot; 10x10 Classic &amp; Hex Grid block-fit puzzle with Zen mode</li>
+          <li><strong>MergeBistro Tycoon</strong><code>com.storefoundry.mergebistro</code> &middot; Cozy kitchen Merge-2 board, VIP orders &amp; 4 Bistro rooms</li>
+          <li><strong>NeonSurvivor Orbit</strong><code>com.storefoundry.neonsurvivor</code> &middot; 60fps one-thumb arena survival with orbital blades</li>
+          <li><strong>PocketBastion TD</strong><code>com.storefoundry.pocketbastion</code> &middot; Tactical path Tower Defense with 5 upgradable towers</li>
+          <li><strong>WaterSort Alchemy</strong><code>com.storefoundry.watersort</code> &middot; 40 deterministic potion color-pouring levels &amp; Mystery vials</li>
+          <li><strong>WordGrid Quest</strong><code>com.storefoundry.wordgrid</code> &middot; Offline 5-letter word deduction &amp; crossword wheel</li>
+          <li><strong>TileMahjong Zen</strong><code>com.storefoundry.tilemahjong</code> &middot; Layered 3-Tile Match Zen puzzle across 10 botanical boards</li>
+          <li><strong>NumberSlide 2048+</strong><code>com.storefoundry.numberslide</code> &middot; Tactical 2048 evolution with 5x5 Grand &amp; 90s Blitz</li>
+          <li><strong>SlimeJump Odyssey</strong><code>com.storefoundry.slimejump</code> &middot; 60fps trajectory sling-climber across 4 vertical biomes</li>
+          <li><strong>Sudoku &amp; Nonogram</strong><code>com.storefoundry.sudokunono</code> &middot; 2-in-1 seeded Sudoku &amp; 12 pixel-art Nonogram puzzles</li>
+        </ul>
+
+        <div class="group-label">C. Android Productivity &amp; Utility Apps — Google Play (10 Products)</div>
+        <ul class="app-list">
+          <li><strong>QuickBill POS</strong><code>com.storefoundry.quickbill</code> &middot; Mobile invoice, estimate &amp; thermal PNG receipt maker with payment QR</li>
+          <li><strong>PocketVault Expense</strong><code>com.storefoundry.pocketvault</code> &middot; Zero-cloud envelope budget &amp; multi-currency expense tracker</li>
+          <li><strong>HabitForge Streak</strong><code>com.storefoundry.habitforge</code> &middot; 365-day heatmap habit tracker with Streak Freeze shields</li>
+          <li><strong>ScanQR Studio</strong><code>com.storefoundry.scanqr</code> &middot; Offline QR &amp; Code-128/EAN-13 generator and scanner studio</li>
+          <li><strong>VoiceMemo BeatPad</strong><code>com.storefoundry.voicememo</code> &middot; Precision WebAudio metronome, reference tuner &amp; 8-pad beat sequencer</li>
+          <li><strong>FastFit HIIT</strong><code>com.storefoundry.fastfit</code> &middot; Tabata/HIIT circuit timer &amp; intermittent fasting tracker</li>
+          <li><strong>PassKeep Vault</strong><code>com.storefoundry.passkeep</code> &middot; Offline AES-256-GCM password vault &amp; RFC 6238 2FA TOTP authenticator</li>
+          <li><strong>UnitCurrency Pro</strong><code>com.storefoundry.unitcurrency</code> &middot; 12-category engineering unit converter, offline FX &amp; EMI calculator</li>
+          <li><strong>FlashMind SRS</strong><code>com.storefoundry.flashmind</code> &middot; SM-2 spaced repetition flashcards with IELTS/JLPT/Tech decks</li>
+          <li><strong>SleepWave Mixer</strong><code>com.storefoundry.sleepwave</code> &middot; 8-channel procedural WebAudio sleep mixer &amp; breathing coach</li>
         </ul>
       </section>
 
       <section>
-        <h3>3. Optional First-Run AI Model Weight Downloads</h3>
+        <h3>2. Data We Do Not Collect (Google Play Data Safety Disclosure)</h3>
         <p>
-          All 10 applications work offline out of the box for core features, games, and utilities.
-          Only two pro media utilities offer optional on-device AI capabilities that download open-source neural weights once upon your explicit activation:
+          For Google Play's <strong>Data Safety</strong> section, all 20 Android apps and games declare <strong>"No data collected"</strong> and <strong>"No data shared with third parties"</strong>. We do not operate backend servers for user content, and we never collect, access, sell, or transmit:
         </p>
         <ul>
-          <li>
-            <strong>DropPix AI (AI Background Removal):</strong> downloads ONNX segmentation weights directly from Hugging Face CDN (<code>huggingface.co</code>) upon first use.
-          </li>
-          <li>
-            <strong>ClipSqueeze &amp; SubAI (Local Whisper AI Subtitles):</strong> downloads GGML/ONNX Whisper speech-to-text weights directly from Hugging Face CDN (<code>huggingface.co</code>) upon first use.
-          </li>
+          <li><strong>Personal &amp; Financial Records:</strong> Passwords, 2FA TOTP seeds, invoices, client names, payment QR payloads, expense entries, budget envelopes, or loan calculations.</li>
+          <li><strong>Health &amp; Wellness Data:</strong> HIIT workout logs, fasting timers, weight entries, sleep mixer presets, or habit streak logs.</li>
+          <li><strong>Media &amp; Documents:</strong> Photos, HEIC/RAW images, scanned PDFs, ID card layouts, wet-ink signatures, videos, audio tracks, QR scan histories, or flashcard decks.</li>
+          <li><strong>Device &amp; Advertising Identifiers:</strong> Android Advertising ID (AAID), IMEI, IP tracking logs, analytics events, third-party crash SDKs, or cross-app tracking tokens.</li>
+          <li><strong>Gameplay Telemetry:</strong> High scores, puzzle progress, tower defense saves, or Pomodoro streaks — all remain strictly on your device.</li>
         </ul>
-        <p>
-          These downloads fetch static model files only. No user media, prompts, or identifiers are uploaded.
-          <strong>VaultPDF Scanner, SwipeClean Studio, PromptPin Studio, PomoPaws Island, Kidoo Joy World, TidyHaven ASMR, RelicDice Tactics,</strong> and <strong>MeowSeek: 100 Cats</strong> perform all processing (including local OCR, perceptual hashing, procedural WebAudio, and game logic) 100% locally with zero network model downloads required.
-        </p>
       </section>
 
       <section>
-        <h3>4. Local Storage, Screen Capture &amp; Sandbox Permissions</h3>
-        <p>
-          Applications request OS permissions strictly for features you explicitly invoke:
-        </p>
+        <h3>3. Local Storage, Cryptography &amp; Device Security</h3>
         <ul>
           <li>
-            <strong>User-Selected Files &amp; Folders:</strong> Apps access only files and directories you explicitly open, select, or drag and drop (e.g. macOS App Sandbox <code>com.apple.security.files.user-selected.read-write</code>).
+            <strong>WebView / LocalStorage &amp; IndexedDB:</strong> All 20 Android apps &amp; games and all 10 desktop apps store user preferences, game progress, trial status, and offline histories locally on your device (<code>localStorage</code> / app data directory). Uninstalling the app or clearing app data removes this local storage.
           </li>
           <li>
-            <strong>Screen Capture for Offline OCR (PromptPin Studio only):</strong> When you trigger screen OCR, screen pixels are processed transiently in local RAM by the on-device OCR engine and are never recorded, saved silently, or transmitted over the network.
+            <strong>AES-256-GCM Client-Side Vault Encryption (PassKeep Vault):</strong> Your master password never leaves memory, is never stored in plaintext, and is never transmitted. Vault entries and 2FA TOTP secrets are encrypted locally using WebCrypto PBKDF2 + <strong>AES-256-GCM</strong> before being written to device storage or exported as user-initiated JSON backups.
           </li>
           <li>
-            <strong>Local State Files:</strong> Trial counters, Pro unlock state, preferences, and local game saves are stored inside your OS application data directory on your own machine.
+            <strong>Optional First-Run Desktop AI Model Downloads:</strong> Only two desktop utilities (<strong>DropPix AI</strong> for ONNX cutout and <strong>ClipSqueeze &amp; SubAI</strong> for Whisper GGML/ONNX) optionally download static open-source model weights from Hugging Face CDN (<code>huggingface.co</code>) when you explicitly invoke those features. All 20 Android apps &amp; games and the other 8 desktop apps require zero external model downloads.
+          </li>
+          <li>
+            <strong>User-Initiated Exports &amp; Camera/File Permissions:</strong> Permissions (e.g., camera for QR scanning in ScanQR Studio, local file selection for backups/receipts, or macOS Sandbox user-selected files) are used strictly on-device when you trigger the corresponding action.
           </li>
         </ul>
       </section>
 
       <section class="kids-callout">
-        <h3>5. Kid-Safe Privacy Commitment (COPPA &amp; GDPR-K) — Kidoo Joy World</h3>
+        <h3>4. Kid-Safe Privacy Commitment (COPPA &amp; GDPR-K) — Kidoo Joy World &amp; Family Games</h3>
         <p>
-          <strong>Kidoo Joy World</strong> is designed specifically for young children and families and strictly complies with the U.S. Children's Online Privacy Protection Act (<strong>COPPA</strong>) and EU <strong>GDPR-K</strong> standards:
+          <strong>Kidoo Joy World</strong> is built specifically for young children and families and strictly complies with the U.S. Children's Online Privacy Protection Act (<strong>COPPA</strong>) and EU <strong>GDPR-K</strong> standards:
         </p>
         <ul>
           <li><strong>Zero Personal Data Collection:</strong> We do not ask for, collect, store, or transmit a child's name, age, email, voice, camera feed, location, or device identifier.</li>
-          <li><strong>Zero Ads &amp; Zero Tracking SDKs:</strong> No behavioral advertising, no third-party analytics SDKs, no telemetry, and no cross-app tracking.</li>
+          <li><strong>Zero Ads &amp; Zero Tracking SDKs:</strong> No behavioral or contextual ad networks, no analytics SDKs, and no telemetry.</li>
           <li><strong>Closed Offline Environment:</strong> No external web links, no chat, no social sharing buttons, and no unmoderated user-generated content inside the child play space.</li>
-          <li><strong>Parental Gate for Purchases / Licensing:</strong> Any Pro upgrade, store checkout, or offline license entry is protected behind an adult parental gate and requires zero child data.</li>
+          <li><strong>Parental Gate for Purchases:</strong> Any Pro upgrade or offline license entry is protected behind an adult parental gate.</li>
         </ul>
         <p>
-          None of the other nine StoreFoundry Labs applications knowingly collect personal data from children or adults either, as no user data or telemetry leaves the user's device.
+          None of the other 29 StoreFoundry Labs desktop or Android apps and games knowingly collect personal data from children or adults either, as all processing occurs strictly offline on-device.
         </p>
       </section>
 
       <section>
-        <h3>6. Licensing &amp; Store Purchases</h3>
+        <h3>5. Google Play Billing, Desktop Stores &amp; Offline License Keys</h3>
         <ul>
           <li>
-            <strong>Microsoft Store &amp; Mac App Store:</strong> In-app purchases, 7-day free trials, and receipt verification are processed directly by Microsoft or Apple under their respective store privacy policies. We never receive your payment card details.
+            <strong>Google Play Billing (Android Apps &amp; Games):</strong> One-time Pro Lifetime unlocks and store purchases inside Google Play builds are processed exclusively by <strong>Google Play Billing</strong> under Google's Privacy Policy and Terms of Service. StoreFoundry Labs never receives your credit card number, billing address, or Google Pay credentials — only Google Play's local entitlement state.
           </li>
           <li>
-            <strong>Direct Purchases (Offline Ed25519 License Keys):</strong> If you purchase a Pro Lifetime key directly via Polar.sh or Lemon Squeezy, checkout and receipt delivery are handled by the Merchant of Record. Inside each app, your Ed25519 license key
-            (<code>DPX-PRO-</code>, <code>CSQ-PRO-</code>, <code>VPDF-PRO-</code>, <code>SWCL-PRO-</code>, <code>PPIN-PRO-</code>, <code>PAWS-PRO-</code>, <code>KIDO-PRO-</code>, <code>TIDY-PRO-</code>, <code>RDIC-PRO-</code>, or <code>MEOW-PRO-</code>)
-            is verified cryptographically offline with zero license-server phone-home checks.
+            <strong>Microsoft Store &amp; Mac App Store:</strong> In-app purchases, 7-day free trials, and receipt verification on Windows and macOS are processed directly by Microsoft or Apple under their respective store privacy policies.
+          </li>
+          <li>
+            <strong>Direct Purchases (Offline Ed25519 License Keys):</strong> If you purchase a Pro Lifetime key directly via Polar.sh or Lemon Squeezy, checkout and receipt delivery are handled by the Merchant of Record. Inside any of the 30 apps or games, your Ed25519 license key
+            (prefixes: <code>DPX-PRO-</code>, <code>CSQ-PRO-</code>, <code>VPDF-PRO-</code>, <code>SWCL-PRO-</code>, <code>PPIN-PRO-</code>, <code>PAWS-PRO-</code>, <code>KIDO-PRO-</code>, <code>TIDY-PRO-</code>, <code>RDIC-PRO-</code>, <code>MEOW-PRO-</code>,
+            <code>BZEN-PRO-</code>, <code>MBIS-PRO-</code>, <code>NSUR-PRO-</code>, <code>PBAS-PRO-</code>, <code>WSRT-PRO-</code>, <code>WGRD-PRO-</code>, <code>TMAH-PRO-</code>, <code>NSLD-PRO-</code>, <code>SLMJ-PRO-</code>, <code>SNON-PRO-</code>,
+            <code>QBIL-PRO-</code>, <code>PVLT-PRO-</code>, <code>HFRG-PRO-</code>, <code>SCQR-PRO-</code>, <code>VMEM-PRO-</code>, <code>FFIT-PRO-</code>, <code>PKVT-PRO-</code>, <code>UCUR-PRO-</code>, <code>FSRS-PRO-</code>, <code>SWAV-PRO-</code>)
+            is verified cryptographically offline with zero phone-home license servers.
           </li>
         </ul>
       </section>
 
       <section>
-        <h3>7. Contact &amp; Policy Updates</h3>
+        <h3>6. Contact &amp; Policy Updates</h3>
         <p>
-          If we update this Privacy Policy to reflect new offline features or store compliance requirements, the revised version and effective date will be published at this URL.
+          If we update this Privacy Policy to reflect new offline features or Google Play / App Store / Microsoft Store compliance requirements, the updated version and effective date will be published at this URL.
         </p>
         <p>
-          For privacy questions, parental inquiries, or support, contact: <strong>support@storefoundry.app</strong>
+          For privacy questions, Google Play Data Safety inquiries, or parental support, contact: <strong>support@storefoundry.app</strong>
         </p>
       </section>
     </main>
 
     <footer>
-      &copy; 2026 StoreFoundry Labs &middot; 10 Local-First Desktop Apps &amp; Cozy Games &middot; Zero-Cloud Architecture
+      &copy; 2026 StoreFoundry Labs &middot; 30 Offline-First Desktop &amp; Android Apps &amp; Games &middot; Zero-Cloud &middot; Zero-Ads
     </footer>
   </div>
 </body>
